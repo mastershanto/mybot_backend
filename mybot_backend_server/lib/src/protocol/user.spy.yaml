@@ -1,0 +1,15 @@
+class: User
+table: users
+fields:
+  id: int?
+  username: String
+  email: String
+  passwordHash: String
+  createdAt: DateTime
+  updatedAt: DateTime?
+  isActive: bool
+indexes:
+  user_username_idx:
+    fields: username
+  user_email_idx:
+    fields: email

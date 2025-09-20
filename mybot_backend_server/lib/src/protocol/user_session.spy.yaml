@@ -1,0 +1,15 @@
+class: UserSession
+table: user_sessions
+fields:
+  id: int?
+  userId: int, relation(parent=users)
+  sessionToken: String
+  refreshToken: String?
+  createdAt: DateTime
+  expiresAt: DateTime
+  lastAccessedAt: DateTime?
+  deviceInfo: String?
+  isActive: bool
+indexes:
+  session_token_idx:
+    fields: sessionToken

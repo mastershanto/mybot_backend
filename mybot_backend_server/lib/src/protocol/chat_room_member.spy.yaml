@@ -1,0 +1,9 @@
+class: ChatRoomMember
+table: chat_room_members
+fields:
+  id: int?
+  chatRoomId: int, relation(parent=chat_rooms)
+  userId: int, relation(parent=users)
+  role: MemberRole
+  joinedAt: DateTime
+  leftAt: DateTime?

@@ -1,0 +1,20 @@
+apiKey:
+  - createApiKey:
+  - getUserApiKeys:
+  - revokeApiKey:
+  - validateApiKey:
+auth:
+  - register:
+  - login:
+  - logout:
+  - refreshToken:
+  - validateSession:
+chat:
+  - createChatRoom:
+  - getUserChatRooms:
+  - sendMessage:
+  - getMessages:
+  - joinChatRoom:
+  - leaveChatRoom:
+greeting:
+  - hello:

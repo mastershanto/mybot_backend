@@ -1,0 +1,5 @@
+class: SendMessageRequest
+fields:
+  chatRoomId: int
+  content: String
+  messageType: MessageType

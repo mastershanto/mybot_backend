@@ -1,0 +1,15 @@
+class: ApiKey
+table: api_keys
+fields:
+  id: int?
+  name: String
+  keyHash: String
+  userId: int, relation(parent=users)
+  permissions: String
+  createdAt: DateTime
+  expiresAt: DateTime?
+  lastUsedAt: DateTime?
+  isActive: bool
+indexes:
+  api_key_hash_idx:
+    fields: keyHash

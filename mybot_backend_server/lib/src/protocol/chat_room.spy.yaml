@@ -1,0 +1,10 @@
+class: ChatRoom
+table: chat_rooms
+fields:
+  id: int?
+  name: String
+  description: String?
+  createdBy: int, relation(parent=users)
+  createdAt: DateTime
+  updatedAt: DateTime?
+  isActive: bool

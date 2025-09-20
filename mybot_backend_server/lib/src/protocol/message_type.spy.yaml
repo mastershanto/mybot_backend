@@ -1,0 +1,6 @@
+enum: MessageType
+values:
+  - text
+  - image
+  - file
+  - system

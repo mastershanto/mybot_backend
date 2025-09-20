@@ -1,0 +1,11 @@
+class: ChatMessage
+table: chat_messages
+fields:
+  id: int?
+  chatRoomId: int, relation(parent=chat_rooms)
+  senderId: int, relation(parent=users)
+  content: String
+  messageType: MessageType
+  timestamp: DateTime
+  editedAt: DateTime?
+  isDeleted: bool

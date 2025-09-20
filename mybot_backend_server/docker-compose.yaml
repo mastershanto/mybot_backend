@@ -1,0 +1,44 @@
+services:
+  # Development services
+  postgres:
+    image: pgvector/pgvector:pg16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: mybot_backend
+      POSTGRES_PASSWORD: "Ukyoxfm9nOVlaO77r_H_wBs-5OTNIcp4"
+    volumes:
+      - mybot_backend_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    ports:
+      - "8091:6379"
+    command: redis-server --requirepass "Sg-bIxrCk55St_kx0xdlhtuou3PJHtzd"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: pgvector/pgvector:pg16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: mybot_backend_test
+      POSTGRES_PASSWORD: "IBM37KHzojBPLma0yAknIVGuI5-HmyIr"
+    volumes:
+      - mybot_backend_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    ports:
+      - "9091:6379"
+    command: redis-server --requirepass "JenUfAaWfTvMobFFs2W08_wxnHz5mx0N"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  mybot_backend_data:
+  mybot_backend_test_data:
